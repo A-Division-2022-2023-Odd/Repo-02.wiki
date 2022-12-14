@@ -2,7 +2,9 @@ Need Statement: Cloth folding (t shirts, baby clothes, Kerchief, tie, socks, poc
 Vindya hostel is in need of cloth folding bot to ease the work of students.
 
 |SI.NO |IDEA/EXISTING SOLUTION| COMPONENTS OF PARTS USED | MECHANISUM/WORKING PRINCIPLE IDENTIFIED | LINKS |ROLL.NO | 
-|------|-----------------------|----------------------------------------|-----|-------| 
-| 1     |                         |                                        |     |       |
-| 2     |                         |                                        |     |       |
-|3     |                          |                                      |     |        |
+|------|-----------------------|----------------------------------------|-----|-------| ------|
+| 1     |    flipping boards   | hinges,gears,dc motor,stepper motor etc                  |  conversion of one kind of motion such as rotary motion into linear motion  |https://youtube.com/shorts/lfn-I83ZVJI?feature=share |   155    |
+| 2     |   smart cloth folding machine   |wires, resistance, servo motor, aluminum sheet, Arduino                                            |  pulse width modulation   |     https://www.youtube.com/embed/XwQsvd-Kqr8?feature=oembed&autoplay=1  |155|
+|3     |     automatic gear driven machine                |  hinges,boards,gears,etc                                    |   works on princile of rack and pinion | https://youtu.be/7iA6dkaXYoo       |155|
+|4|semi automatic cloth folding machine|rotors,motors,boards,power source,etc|----------------|https://youtu.be/QUTp5scy23k|155| 
+|5|cloth folding machine|boards,conveyer belt,dc motors etc|lorentz law|https://youtube.com/shorts/6EIkuXi4WTo?feature=share|155|
