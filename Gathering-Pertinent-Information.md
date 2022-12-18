@@ -8,8 +8,3 @@ Vindya hostel is in need of cloth folding bot to ease the work of students.
 |3     |     automatic gear driven machine                |  hinges,boards,gears,etc                                    |   works on princile of rack and pinion | https://youtu.be/7iA6dkaXYoo       |155|
 |4|semi automatic cloth folding machine|rotors,motors,boards,power source,etc|----------------|https://youtu.be/QUTp5scy23k|155| 
 |5|cloth folding machine|boards,conveyer belt,dc motors etc|lorentz law|https://youtube.com/shorts/6EIkuXi4WTo?feature=share|155|
-|6|Indications
-LEDlights|buzzers,beep,
-etc|--------
-https://youtu.be/GPDx6GiBKaw
-|126|
