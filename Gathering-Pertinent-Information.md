@@ -10,4 +10,9 @@ Vindya hostel is in need of cloth folding bot to ease the work of students.
 |5|cloth folding machine|boards,conveyer belt,dc motors etc|lorentz law|https://youtube.com/shorts/6EIkuXi4WTo?feature=share|155|
 |6|Indication sound buzzers ,Led light|
  https://youtu.be/GPDx6GiBKaw|126|
+|7|Types of folding devices
+Rolling|folding,sliding
+Etc|------------------------
+https://youtu.be/v5sMyz848_g|126|
+
 
