@@ -1,0 +1,2 @@
+Sensory type cloth folding machine uses sensors like IR sensor, Ultra Sonic sensor, LIDAR sensor. The sensor will sense the cloth and turns on the machine
+and initiate cloth folding process automatically. When the cloth is folded and moved to storage box then the process stops and the final indication is given to the user after completion of the process.
