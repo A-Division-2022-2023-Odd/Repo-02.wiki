@@ -1,0 +1,1 @@
+A cloth folding machine works on a mechanical lever system.The system consists of a lever arm that is attached to a motor ,which is connected to the cloth material .when the motor is activated the lever arm moves up and down in a controlled motion ,folding the cloth material into the desired shape,The system can be adjusted to fold various size and types of fabric 
