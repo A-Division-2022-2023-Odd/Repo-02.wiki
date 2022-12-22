@@ -25,6 +25,19 @@ Be easily used and stored once used.
 2. Who will use it?
 
 The type of consumers this product is aimed at are families, students and workers who, in the hustle and bustle of their daily activities, find themselves with little time for this type of activity. Consequently, consumers can be people of any age who are trying to optimize their time in the best possible way.
+3. Purpose of Machine developed?
+To fold the clothes in a faster way , and be consistent and store properly.
+
+**COMPONENTS REQUIRED**
+* Arduino board
+* folding boards
+* hinges
+* servo motors 
+* stepper motors
+*power supply
+*jumper wires
+*IR sensors
+*storage box 
 
 
 
