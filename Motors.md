@@ -1,0 +1,1 @@
+These motors used to provide rotatary motion motion which is required in our project ,In our project we have used servo motos and relay motors which will provide neccesary torque required in flipping the board.
