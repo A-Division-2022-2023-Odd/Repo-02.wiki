@@ -17,9 +17,4 @@ Weight2 = Density x volume
 Weight3 = Density x volume 
         117x
   W3 =0.0892
-
-= 1.2kg volume=0.30 x 0.25 x 0.0008 = 0.00006m^3 Weight = Density x Volume
-
-= 0.48 x 0.0006 =2.8kg
-
 Total Embodied Energy = Unit embodied Energy x Weight
